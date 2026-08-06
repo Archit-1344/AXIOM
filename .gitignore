@@ -104,3 +104,45 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+
+# ==========================================
+# Team ACube Additional Custom Rules
+# ==========================================
+
+# OS-specific files (prevents Windows/Mac junk files from syncing)
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# Code Editor settings (VS Code & JetBrains Rider settings)
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln.docstates
+Why are these additions important?
+.DS_Store / Thumbs.db: If you are on Windows and Areeba is on a Mac, your operating systems will constantly generate these invisible files in every folder. If they aren't ignored, you'll have constant, annoying Git conflicts on files you didn't even edit.
+.vscode/ / .idea/: This prevents your personal editor setups, window layouts, and local preferences from overriding Areeba's or Archit's editor settings.
+2. Next Steps (Run these in VS Code Terminal)
+Now that your folder structure is built  and your .gitignore is finalized, save the file and run these commands to share this project with your team:
+# 1. Initialize Git (if you haven't already)
+git init
+
+# 2. Add your GitHub repository link
+# (Replace with your actual repo link)
+git remote add origin https://github.com/YourUsername/YourRepositoryName.git
+
+# 3. Stage your files (The .gitignore will make sure only clean files are added)
+git add .
+
+# 4. Save your setup with a commit message
+git commit -m "Setup: Clean folder structure and team-proof gitignore"
+
+# 5. Push this anchor template to your main branch
+git branch -M main
+git push -u origin main
